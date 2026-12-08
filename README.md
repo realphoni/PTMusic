@@ -4,16 +4,19 @@
 PTMusic is a music app made by Phoni Technology.
 This is a passion project, so it will not be updated regularly.
 
-## Who even are you?
-I'm Phoni, a pan dude. 13 and on YouTube as @Phoni1RBX. I've made PTBrowser before.
+## Recent Additions
+TBD... stay tuned for 27.1.0........
+
+## Supported platforms
+PTMusic supports PC (26.6.0), Android (26.9.2.1), and soon to have iOS (27.1.x), MacOS (unconfirmed, maybe), and Linux (also unconfirmed).
 
 ## Requirements
 ### MUST need
 For betas, you must have Pygame and Mutagen.
 ### Minimum
-Windows 8.1 (Tested on VM), atleast 40Mb of RAM (not joking)
+Android 8.0, iOS 26 (Tested on Xcode), Windows 8.1 (Tested on VM), atleast 40Mb of RAM (not joking)
 ### Recommended
-Windows 10 (Tested)/Windows 11, atleast 4gb of RAM
+Android 16 (Tested), iOS 27 (Tested), Windows 10 (Tested)/Windows 11, atleast 4gb of RAM on PC
 
 ## Features
 ### Kind of inspired by Aero
@@ -30,9 +33,6 @@ idk why not
 
 ## What even is PT?
 PT, also known as Phoni Technology is a fictional company made by me. It's internet appearence was in 2019 through Roblox.
-
-## How do I build it?
-No.
 
 ## Warnings
 please dont unironically use this, its ass
