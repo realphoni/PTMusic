@@ -23,7 +23,7 @@ Android 16 (Tested), iOS 27 (Tested), Windows 10 (Tested)/Windows 11, atleast 4g
 It kinda looks like Aero.
 
 ## All supported files
-PTMusic supports MP3, FLAC, WAV, M4A, MIDI, PTMF, and WMA. THe only ones tested have been MP3 and MIDI.
+PTMusic supports MP3, FLAC, WAV, M4A, MIDI, PTM, PTMX, and WMA. THe only ones tested have been MP3 and MIDI.
 
 ## Goes well with PTMusic:
 PTMusic does well with PTBrowser, and eventually another PT program that I wont spoil the name of :)))))
